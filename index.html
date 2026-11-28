@@ -117,7 +117,9 @@ footer{text-align:center;color:#b9b9b9;font-size:13px;padding-block:24px 40px}
     <a class="btn line dark" data-ig>انستجرام</a>
     <a class="btn line dark" data-fb>فيسبوك</a>
     <a class="btn line dark" data-mail>إيميل</a>
+    <a class="btn line dark" data-map>موقع الجيم على الخريطة</a>
   </div>
+  <div id="mapbox" hidden style="margin-top:16px"><iframe id="mapframe" title="موقع الجيم" loading="lazy" style="width:100%;height:260px;border:0;border-radius:16px" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
 </section>
 
 <section class="qr"><img src="data:image/png;base64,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" alt="كود QR لحفظ جهات اتصال الكابتن عمر"><div><b>امسح الكود واحفظ رقمي</b><p>بيحفظ جهة اتصال الكابتن عمر بأرقامه على موبايلك.</p></div></section>
@@ -130,6 +132,8 @@ window.SITE = {
   email: 'omar.omar339922@gmail.com',
   instagram: 'https://www.instagram.com/omertarek',
   facebook: 'https://www.facebook.com/share/1FUrsbLXEs/',
+  mapUrl: 'https://www.google.com/maps/search/?api=1&query=30.824401%2C30.815445',
+  mapEmbed: 'https://maps.google.com/maps?q=30.824401,30.815445&z=16&output=embed',
   tiktok: 'https://www.tiktok.com/@omertareklevroneegypt',
   // Product names and sizes from Omar's trader list. No prices (Omar's rule). Add "img" with a file in assets/ once photos arrive.
   products: [
@@ -151,6 +155,8 @@ window.SITE = {
   each('[data-wa]', function (a) { a.href = wa(S.wa1, a.getAttribute('data-msg') || ''); a.target = '_blank'; a.rel = 'noopener'; });
   each('[data-wa2]', function (a) { a.href = wa(S.wa2, a.getAttribute('data-msg') || ''); a.target = '_blank'; a.rel = 'noopener'; });
   set('[data-fb]', S.facebook); set('[data-ig]', S.instagram); set('[data-tt]', S.tiktok);
+  set('[data-map]', S.mapUrl);
+  if (S.mapEmbed) { document.getElementById('mapframe').src = S.mapEmbed; document.getElementById('mapbox').hidden = false; }
   set('[data-mail]', S.email ? 'mailto:' + S.email : '');
   var p = document.getElementById('products');
   S.products.forEach(function (x) {
